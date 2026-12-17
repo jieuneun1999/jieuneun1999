@@ -1,12 +1,10 @@
 # Brian Reyes
 
-**Software Developer · AI Systems & Automation**
+**Software & Systems Developer**
 
-I build software across intelligent automation, full-stack applications, and game development.
+Building software across intelligent systems, automation, and interactive digital experiences.
 
-My work spans:
-
-- Business automation and system integrations
-- AI-enabled applications and agentic workflows
-- Web, mobile, and backend development
-- Game systems, 3D environments, and interactive experiences
+- **Automation & Integrations** — Workflow orchestration and connected systems.
+- **AI Development** — Model integration, intelligent applications, and agentic systems.
+- **Software Engineering** — Full-stack web, mobile, and backend development.
+- **Game Development** — Gameplay systems, 3D world development, and real-time visual effects.
